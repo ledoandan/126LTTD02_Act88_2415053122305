@@ -7,7 +7,9 @@ android {
     compileSdk {
         version = release(37)
     }
-
+buildFeatures{
+    viewBinding = true
+}
     defaultConfig {
         applicationId = "com.example.a126lttd02_act88_2415053122305"
         minSdk = 24
