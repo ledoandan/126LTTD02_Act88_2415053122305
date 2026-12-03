@@ -13,7 +13,7 @@ class VatTuAdapter (
 ) : RecyclerView.Adapter<VatTuAdapter.VatTuVH>(){
     inner class VatTuVH(val binding: ItemVatTuBinding): RecyclerView.ViewHolder(binding.root)
 
-    override fun onCreateViewHoder(parent: ViewGroup, viewType:Int):VatTuVH{
+    override fun onCreateViewHolder(parent: ViewGroup, viewType:Int):VatTuVH{
         val binding = ItemVatTuBinding.inflate(LayoutInflater.from(parent.context),parent,false)
         return VatTuVH(binding)
     }
